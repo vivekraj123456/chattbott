@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "app/api/chat/message/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/chat/history/route.ts": {
+      "maxDuration": 60
+    }
+  }
+}
